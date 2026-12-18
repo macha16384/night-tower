@@ -2222,6 +2222,7 @@
         "「突然、来なくなりましてね～」",
         "「自宅も、すでにすっからかんですわ……」",
         "徳川は手を上げ、あきれたような顔を見せた。",
+        { if: { gimmicks: "none" }, text: "太田が港湾事務所に姿を見せなくなったのは、黒沢が時計塔で人影を取り逃がした翌日からだという。" },
         "『本当に、何も知らないのだろうか……』",
         "黒沢は、徳川の顔を見ながらそう思った。",
         "大下は相変わらず管理人を続けていたが、それ以上は何も語らなかった。",
@@ -5894,7 +5895,7 @@ var SAVE_FAILURE_MESSAGE = "ゲームデータを保存できませんでした�
 var lastKnownAutosaveRaw = null;
 var saveFailureNotified = false;
 var saveConflictDetected = false;
-var GAME_VERSION = "0.9.0-dev.c0802.38"; /* M工程追加修正 第1章専用テスト配布候補（F4-Factory M工程追加修正指示書 Ver.1.0 2026-12-17、IR37-01〜07対応。正式公開版ではない） */
+var GAME_VERSION = "0.9.0-dev.c0802.39"; /* O工程 後日談文章追加修正 第1章専用テスト配布候補（F4-Factory O工程 後日談文章追加修正指示書 Ver.1.0 2026-12-18、O-PT38-01対応。正式公開版ではない） */
 var RECORD_FORMAT = "yokohama-three-towers-record";
 var AUTOSAVE_FORMAT = "yokohama-three-towers-autosave";
 var STORAGE_KEY_NAMESPACE = "test.c1."; /* M工程: 第1章専用テスト配布系列の安定名前空間（y3t.test.c1.<area>.<kind>）。開発版・マスター版・既存公開版と分離し、旧版データは自動移行しない。正式公開版への引き継ぎ・移行は後工程で決める */
